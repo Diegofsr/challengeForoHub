@@ -1,0 +1,13 @@
+### 1. Registrar un nuevo Tópico (POST)
+POST http://localhost:8080/topicos
+Content-Type: application/json
+
+{
+    "titulo": "Duda sobre Spring Boot",
+    "mensaje": "No entiendo cómo funciona el @RestController",
+    "autor": "Diego Santos",
+    "curso": "Java Backend"
+}
+
+### 2. Listar los Tópicos (GET)
+GET http://localhost:8080/topicos
